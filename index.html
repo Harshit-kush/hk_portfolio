@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Harshit Kushwah — Computer Science Engineering student and frontend developer." />
+  <title>Harshit Kushwah | Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-glow glow-one"></div><div class="page-glow glow-two"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">HK<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme">☼</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="availability"><span class="pulse"></span> Open to opportunities</div>
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Harshit<br><span>Kushwah.</span></h1>
+        <h2>Frontend Developer <i>in the making.</i></h2>
+        <p class="hero-text">I build clean, responsive web experiences and enjoy turning ideas into useful digital products. Currently pursuing Computer Science Engineering.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#projects">Explore my work <span>↗</span></a><a class="btn btn-ghost" href="#contact">Let's connect</a></div>
+        <div class="hero-meta"><span>📍 Indore, India</span><span>Computer Science Engineering</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="profile-card">
+          <div class="profile-top"><span>PORTFOLIO / 2026</span><span class="profile-dot"></span></div>
+          <div class="monogram">H<span>K</span></div>
+          <div class="profile-bottom"><div><strong>Curious mind.</strong><br><span>Building for the web.</span></div><span class="arrow-mark">↗</span></div>
+        </div>
+        <div class="float-chip chip-code"><span>⌘</span> HTML · CSS · JS</div>
+        <div class="float-chip chip-design"><span>✳</span> Design minded</div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT ME</p><h2>Turning curiosity<br>into <span>creation.</span></h2></div>
+      <div class="about-content">
+        <p class="about-lead">I'm a Computer Science Engineering student with a strong interest in frontend development and practical problem-solving.</p>
+        <p>I enjoy creating websites that are simple to use, responsive across devices, and thoughtfully designed. I have worked on projects involving dashboards, e-commerce flows, APIs, and browser storage. I’m currently strengthening my JavaScript and exploring modern frontend tools.</p>
+        <div class="about-stats"><div><strong>07.6</strong><span>B.Tech CGPA</span></div><div><strong>06+</strong><span>Projects explored</span></div><div><strong>2027</strong><span>Graduation target</span></div></div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">02 / WHAT I WORK WITH</p><h2>My <span>toolkit.</span></h2></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">⌁</div><h3>Frontend</h3><p>Building responsive interfaces and interactive web pages.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div></article>
+          <article class="skill-card"><div class="skill-icon">⌘</div><h3>Programming</h3><p>Learning core programming concepts and problem-solving.</p><div class="tags"><span>Python</span><span>JavaScript</span></div></article>
+          <article class="skill-card"><div class="skill-icon">▤</div><h3>Tools & Backend</h3><p>Working with development tools, APIs, and databases.</p><div class="tags"><span>Git / GitHub</span><span>VS Code</span><span>MySQL</span><span>Node.js basics</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading projects-heading"><div><p class="eyebrow">03 / SELECTED WORK</p><h2>Things I've <span>built.</span></h2></div><p class="heading-note">A selection of practice projects<br>and ideas brought to life.</p></div>
+      <div class="projects-grid">
+        <article class="project-card project-featured"><div class="project-art art-expense"><div class="mock-window"><div class="mock-bar"><i></i><i></i><i></i><span>expense.app</span></div><div class="mock-content"><small>TOTAL BALANCE</small><b>₹24,850</b><div class="mock-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></div><div class="project-info"><div><span class="project-type">01 / WEB APP</span><h3>Expense Tracker</h3></div><p>Track income, expenses, and balance with a clean dashboard and browser-based data storage.</p><div class="project-footer"><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><span class="project-number">01</span></div></div></article>
+        <article class="project-card"><div class="project-art art-shop"><div class="shop-symbol">S<span>+</span></div><div class="shop-caption">SHOP<span>EASY</span></div><div class="shop-lines"></div></div><div class="project-info"><div><span class="project-type">02 / E-COMMERCE</span><h3>ShopEasy</h3></div><p>An e-commerce and reseller concept with product browsing, stock management, and referral-based features.</p><div class="project-footer"><div class="tags"><span>HTML/CSS/JS</span><span>Node.js</span><span>MySQL</span></div><span class="project-number">02</span></div></div></article>
+        <article class="project-card"><div class="project-art art-weather"><div class="weather-sun">☼</div><div class="weather-temp">28°</div><div class="weather-label">WEATHER DASHBOARD</div><div class="weather-cloud">☁</div></div><div class="project-info"><div><span class="project-type">03 / API PROJECT</span><h3>Weather Dashboard</h3></div><p>Search a city and view dynamically updated weather information using a REST API.</p><div class="project-footer"><div class="tags"><span>HTML</span><span>CSS</span><span>REST API</span></div><span class="project-number">03</span></div></div></article>
+        <article class="project-card"><div class="project-art art-interview"><div class="interview-window"><span>AI INTERVIEW</span><b>Tell me about<br>yourself.</b><div class="voice-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div><div class="project-info"><div><span class="project-type">04 / LEARNING PROJECT</span><h3>AI Interview Simulator</h3></div><p>A practice platform concept with role-based interview questions and difficulty levels.</p><div class="project-footer"><div class="tags"><span>JavaScript</span><span>Node.js</span><span>MySQL</span></div><span class="project-number">04</span></div></div></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="container contact-wrap"><div><p class="eyebrow">04 / GET IN TOUCH</p><h2>Have an idea?<br>Let's make it <span>real.</span></h2><p class="contact-copy">I'm open to frontend opportunities, internships, and collaborations. Feel free to reach out.</p></div><div class="contact-panel"><p>READY WHEN YOU ARE</p><a class="email-link" id="emailLink" href="mailto:your.email@example.com">your.email@example.com <span>↗</span></a><div class="social-links"><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div></div></section>
+  </main>
+  <footer class="footer container"><a class="logo" href="#home">HK<span>.</span></a><p>Designed & built with care.</p><span>© <span id="year"></span> Harshit Kushwah</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
